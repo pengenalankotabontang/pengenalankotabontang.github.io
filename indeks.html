@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengenalan Kota Bontang - Kalimantan Timur</title>
+    <style>
+        /* Gaya dasar (CSS) untuk membuat tampilan lebih baik */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: hsl(240, 77%, 25%); /* Warna hijau tua khas Hutan Mangrove/Laut */
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        nav {
+            background-color:rgb(140, 147, 225); /* Sedikit lebih terang */
+            padding: 10px 0;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            margin: 0 5px;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        nav a:hover {
+            background-color: #b594e9;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+        section {
+            padding: 20px;
+            margin-bottom: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #633fa7;
+            border-bottom: 2px solid #7258a1;
+            padding-bottom: 5px;
+            margin-top: 0;
+        }
+    </style>
+</head>
+<body>
+
+   
+
+    <header>
+        <marquee style= "font-size: 1.2em; color: #260366; font-weight: bold; background:rgb(140, 147, 225); padding: 8px 0; border-radius: 6px; margin-bottom: 12px;">
+             <h3> Pengenalan Kota Bontang-Kalimantan Timur </h3>
+        </marquee>
+        
+        <p>Jelajahi Kota Industri dan Wisata Bahari di Kalimantan Timur</p>
+    </header>
+
+    <nav>
+        <a href="#profil">Profil</a>
+        <a href="#geografis">Geografi</a>
+        <a href="#Industri">Industri</a>
+        <a href="#destinasi">Destinasi</a>
+        <a href="Budaya">Budaya</a>
+    <input type="text" id="searchBox" placeholder="Cari di Bontang..." style="padding:8px; border-radius:5px; border:1px solid #ccc; margin-left:15px; width:170px;">
+    <button onclick="searchBontang()" style="padding:8px 15px; margin-left:10px; border-radius:5px; border:none; background-color:#260366; color:white; cursor:pointer;">Cari</button>
+    <script>
+        function searchBontang() {
+            var query = document.getElementById("searchBox").value.toLowerCase();
+            if (!query) {
+                alert("Silakan masukkan kata kunci untuk pencarian.");
+                return;
+            }
+            // Cek apakah query cocok dengan bagian apapun dari halaman
+            // Mendapatkan semua section yang punya id
+            var found = false;
+            var sections = document.querySelectorAll('section[id]');
+            sections.forEach(function(section) {
+                if (section.innerText.toLowerCase().includes(query)) {
+                    section.scrollIntoView({behavior: "smooth"});
+                    // Optionally, highlight section
+                    section.style.backgroundColor = "#fcffaf";
+                    setTimeout(function() { section.style.backgroundColor = "white"; }, 1500);
+                    found = true;
+                }
+            });
+            if (!found) {
+                alert("Tidak ditemukan konten yang relevan dengan kata kunci: " + query);
+            }
+        }
+        // Mengizinkan enter untuk melakukan pencarian juga
+        document.getElementById("searchBox").addEventListener("keydown", function(e){
+            if (e.key === "Enter") {
+                searchBontang();
+            }
+        });
+    </script>
+
+    <div class="container">
+
+        <section id="profil">
+            <h2>Profil Kota Bontang</h2>
+            <p>
+                Kota Bontang adalah salah satu kota yang terletak di Provinsi Kalimantan Timur. Dikenal sebagai **Kota Industri** berkat keberadaan pabrik-pabrik besar seperti PT Pupuk Kalimantan Timur (Pupuk Kaltim) dan PT Badak NGL (pengolah gas alam cair). 
+            </p>
+            <div style="text-align:center; margin-bottom:24px;">
+                <img src="gambar/pupuk kaltim.png" alt="pupuk kaltim" style="max-width:80%; height:auto; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.15);">
+            </div>
+            <p>
+                Meskipun identik dengan industri, Bontang juga menyimpan potensi alam yang indah, terutama wisata bahari dan hutan mangrove. Kota ini memiliki slogan "Bontang Jago" (Jujur, Aman, Gotong Royong). Semboyan kota ini adalah TAMAN (Tertib, Agamis, Mandiri, Aman, dan Nyaman), dengan slogan pemerintahannya "Bessai Berinta" (Mendayung Bersama). 
+            </p>
+        <table>
+            <ul>
+                <h4> Arti Lambang Pemerintahan Kota Bontang </h4>
+            </ul>   
+                <tr>
+                    <td> 1. </td> <td> Negara berbentuk perisai berbentuk persegi lima melambangkan jiwa dan semangat falsafah Negara Pancasila </td>
+                </tr>
+                <tr>
+                    <td> 2. </td> <td> Bintang bersudut lima melambangkan bahwa masyarakat yang beragama dan percaya kepada Tuhan Yang Maha Esa </td>
+                </tr>
+                <tr>
+                    <td> 3. </td> <td> Padi berjumlah 12, kapas 10 adalah melambangkan : Kemakmuran dan Terbentuknya Kota Bontang pada tanggal 12 oktober </td>
+                </tr>
+                <tr>
+                    <td> 4. </td> <td> Daun pohon berwarna hijau melambangkan kesuburan </td>
+                </tr>
+                <tr>
+                    <td> 5. </td> <td> Perisai dan tombak (dalam bahasa daerah disebut sangkil dan bujuk) serta sembilan garis putih pada sangkil dan sembilan garis putih pada bujak melambangkan perdamaian </td>      
+                </tr>
+        </table>
+            <ul>
+                <li>**Provinsi:** Kalimantan Timur</li>
+                <li>**Julukan Populer:** Kota Industri, Kota Taman</li>
+                <li>**Moto:** Bontang Jago</li>
+            </ul>
+            </section>
+        <section id="Geografis">
+            <h2>🗺️Geografi Kota Bontang</h2>
+             <p> 
+                 Kota Bontang memiliki letak yang cukup strategis, yaitu terletak pada Jalan Trans-Kaltim dan berbatasan langsung dengan Selat Makassar, sehingga menguntungkan dalam mendukung interaksi wilayah Kota Bontang dengan wilayah lain di luar Kota Bontang. Wilayah Kota Bontang memiliki luas sebesar 161,88 km². Secara astronomis, Kota Bontang terletak antara 117°23' sampai dengan 117°38' Bujur Timur dan 0°01' sampai dengan 0°12' Lintang Utara.
+                 Merujuk lokasinya,Kota Bontang dilalui oleh garis ekuator atau garis khatulistiwa yang terletak pada garis lintang 0°. Kota Bontang juga masuk ke dalam zona Waktu Indonesia Tengah (WITA). Luas wilayah Kota Bontang adalah 161,88 kilometer persegi yang terbagi menjadi tiga kecamatan.
+             </p>
+             <div style="text-align:center; margin-bottom:24px;">
+                <img src="gambar/peta kota bontang.jpg" alt="peta kota bontang" style="max-width:60%; height:auto; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.15);">
+            </div>
+            </section>
+        <section id="industri">
+            <h2>🏭 Sektor Industri Utama</h2>
+            <p>Perekonomian Bontang sangat didominasi oleh sektor industri besar yang menjadi tulang punggung ekspor nasional. Perekonomian Bontang didominasi oleh industri yang bergerak di bidang energi dan pupuk. Berikut adalah penjelasan mendalam tentang ketiga sektor tersebut:</p>
+            
+            <h3> 1. Industri Gas Alam Cair (Liquefied Natural Gas - LNG) </h3>
+            <p> PT Badak NGL mengoperasikan kompleks kilang LNG yang bertugas memproses gas alam mentah menjadi LNG. Gas alam yang diekstraksi dari ladang-ladang di Kalimantan Timur disalurkan ke kilang. Di sana, gas tersebut didinginkan hingga suhu $–162^{\circ}\text{C}$ hingga menjadi cair (LNG), yang volumenya jauh lebih kecil sehingga efisien untuk diangkut menggunakan kapal tanker khusus ke berbagai negara pembeli, terutama di Asia Timur. Kompleks kilang Bontang adalah salah satu fasilitas produksi LNG terbesar di dunia, memberikan kontribusi besar terhadap ekspor energi Indonesia.</p>
+            
+            <h3> 2. Industri Pupuk dan Petrokimia </h3>
+            <p> Memproduksi berbagai jenis pupuk, terutama Urea dan Amonia, serta produk petrokimia lainnya. Pupuk Kaltim adalah produsen pupuk urea terbesar di Indonesia dan Asia Tenggara. Produknya disalurkan untuk kebutuhan pertanian domestik maupun ekspor. Industri pupuk di Bontang sangat terkait erat dengan industri gas (LNG) karena gas alam (metana) merupakan bahan baku utama yang digunakan dalam proses pembuatan amonia, yang kemudian diproses lebih lanjut menjadi pupuk urea.</p>
+        
+            <h3> 3. Industri Jasa Penunjang dan Turunan </h3>
+            <p> Karena tingginya volume ekspor gas dan pupuk, Bontang memiliki fasilitas pelabuhan yang maju dan kegiatan logistik yang intensif, termasuk pengangkutan dan penyimpanan. Banyak perusahaan lokal dan nasional yang bergerak dalam jasa konstruksi, pemeliharaan, rekayasa, dan penyediaan barang/jasa (supplier) yang secara eksklusif melayani kebutuhan operasional PT Badak NGL dan PKT. Pertumbuhan industri membawa masuk ribuan pekerja dan ekspatriat, yang mendorong sektor perdagangan, perhotelan, perumahan, dan jasa layanan lainnya untuk melayani populasi pekerja industri tersebut.</p>
+        </section>
+
+        <section id="destinasi">
+            <h2>💫Destinasi Wisata Unggulan</h2>
+            <p>
+                Bontang menawarkan berbagai objek wisata yang menarik, mulai dari keindahan laut hingga edukasi alam. Berikut beberapa destinasi tempat wisata yang wajib dikunjungi:
+            </p>
+            
+            <h3>1. Pulau Beras Basah🏝️</h3
+            <p> 
+                Asal mula nama Beras Basah menurut cerita rakyat setempat berasal dari kata "beras" dan "basah". Dahulu kala, terdapat kapal milik kesultanan kutai yang sedang berlayar di Selat Makassar. Kapal tersebut membawa bahan pangan yang diantaranya adalah beras. Kapal tersebut tiba - tiba saja karam dan menumpahkan bawaannya. Karena perairan tempat kapal karam tersebut dangkal maka bawaan kapal tersebut yang sebagian besar adalah beras tidak tenggelam, melainkan muncul sebagian seperti gundukan. Lama - kelamaan gundukan beras tersebut berubah menjadi pulau berpasir putih seperti beras yang selalu basah karena dikelilingi oleh lautan.
+            </p>        
+                <img src="gambar/1.jpg" alt="pulau beras basah" style="max-width:60%; height:auto; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.15);">
+
+            <p>
+                Beras Basah, merupakan sebuah pulau kecil yang berlokasi di Selat Makassar Timur bagian Pulau Kalimantan. Secara administratif, pulau ini berada di bawah naungan Pemerintah Kota Bontang, Provinsi Kalimantan Timur (Kaltim). 
+
+                Pulau kecil yang memiliki pesona magis ini menawarkan keindahan pantainya yang sangat memukau. Air lautnya sangat jernih, dipadu dengan keindahan pantai yang terhampar pasir putih.
+
+                Tak hanya itu, para pengunjung juga dapat melihat keindahan ikan-ikan kecil di dasar laut, yang sesekali melintas di antara terumbu karang.
+
+                Bahkan, terdapat berbagai wahana permainan yang dapat disewa seperti banana boat, peralatan snorkeling, hingga fasilitas penunjang lainnya seperti dermaga, mushola, gazebo, pujasera, toilet, dan cinderamata.
+                Pulau kecil dengan pasir putih bersih dan air laut yang jernih. Cocok untuk *snorkeling*, berenang, atau sekadar bersantai menikmati pemandangan.
+            </p>
+
+            <h3>2. Taman Nasional Kutai🏕️</h3>
+            <div style="text-align:center; margin-bottom:24px;">
+                <img src="gambar/taman nasional kutai.jpeg" alt="taman nasional kutai" style="max-width:65%; height:auto; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.15);">
+            </div>
+            <p>
+                Taman Nasional Kutai (TNK) adalah salah satu taman nasional terbesar dan tertua di Indonesia. Terletak di wilayah Kabupaten Kutai Timur dan sebagian kecil wilayah Kota Bontang, TNK memiliki luas lahan total sekitar 198.629 hektare. TNK menawarkan berbagai daya tarik bagi para pengunjung, mulai dari keindahan alam, keanekaragaman flora dan fauna, hingga objek wisata budaya dan sejarah.
+
+                TNK memiliki sejarah yang panjang dan menarik. Awalnya, kawasan ini merupakan Hutan Persediaan yang ditetapkan oleh Pemerintah Hindia Belanda pada tahun 1934 dengan luas 2 juta hektar. Pada tahun 1936, Sultan Kutai mengubah statusnya menjadi Suaka Margasatwa Kutai dengan luas 306.000 hektar. Sejak saat itu, TNK mengalami berbagai perubahan status dan luas lahan akibat konflik kepentingan antara pelestarian alam dan pembangunan ekonomi1 Pada tahun 1995, TNK resmi ditetapkan sebagai taman nasional oleh Menteri Kehutanan.   
+            </p>
+
+            <h3>3. Bontang Kuala🌉</h3>
+            <div style="text-align:center; margin-bottom:24px;">
+                <img src="gambar/bontang kuala.jpg" alt="bontang kuala" style="max-width:60%; height:auto; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.15);">
+            </div>
+            
+            <p>
+                Kampung Apung Bontang Kuala terdiri atas rumah-rumah kayu ulin yang terapung di laut Kota Bontang. Kawasan wisata Kampung Laut Bontang Kuala ini merupakan salah satu tujuan wisata lokal maupun mancanegara. Kawasan wisata ini merupakan perkampungan yang awalnya dihuni oleh nelayan.
+
+                Perkembangan Kampung Apung Bontang Kuala yang awalnya merupakan cikal bakal Kota Bontang kini beralih menjadi potensi wisata yang menjanjikan. Komoditas unggulan hasil lautnya berupa udang, kepiting, ikan kerapu, rumput laut,dan tiram yang banyak diminati oleh pasar luar negeri menjadi daya tarik utama pariwisata Kota Bontang. Ditambah lagi dengan keunggulan sumber daya alamnya berupa pantai, pulau, hutan bakau dan terumbu karang. 
+            </p>
+
+            <h3>4. Pulau Segajah🏝️</h3>
+            <div style="text-align:center; margin-bottom:24px;">
+                <img src="gambar/pulau segajah2.jpeg" alt="pulau segajah2" style="max-width:60%; height:auto; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.15);">
+            </div>
+            <p>
+                Pulau ini sangat unik karena hanya akan muncul di siang hari saja saat air laut sedang surut. Meski pulau kecil, namun keindahannya tetap tidak bisa disepelekan.
+
+                Saat datang, kamu akan disambut pulau kecil dengan pasir putih yang masih alami. Selain tersihir dengan pesonanya, kamu bisa berenang, bersantai dengan floaties, snorkeling, dan bisa piknik tipis-tipis bersama dengan keluarga.
+            </p>
+
+            <h3>5. Hutan Mangrove Berbas Pantai🌳</h3>
+            <p> 
+                Hutan Mangrove Berbas di Bontang, Kalimantan Timur, adalah area hutan bakau di Kelurahan Berbas Pantai yang populer sebagai tempat wisata alam dan rekreasi. Selain menjadi ruang terbuka hijau bagi warga untuk menikmati matahari terbit, hutan ini juga berfungsi sebagai benteng alami yang melindungi pesisir dari abrasi dan menjadi habitat berbagai biota laut. Pengunjung dapat menikmati pemandangan melalui jembatan kayu dan beraktivitas seperti berjalan-jalan dan bersepeda. 
+                Taman Mangrove Berbas Pantai Bontang dilengkapi pemandangan laut. Pengunjung pun disuguhi pemandangan pantai di Bontang yang hijau oleh mangrove dan menghadap laut luas.
+
+                Mangrove Park Berbas sudah dilengkapi fasilitas yang memadai, seperti mushola, gazebo, pujasera, toilet, dan tracking. Ada juga menara mangrove 10 meter untuk berfoto. Yang menarik, pengunjung tempat wisata ini tidak perlu membayar tiket masuk.
+            </p>
+            <div style="text-align:center; margin-bottom:24px;">
+                <img src="gambar/berbas.jpg" alt="mangrove" style="max-width:60%; height:auto; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.15);">
+            </div>
+            <p>
+                Bukan cuma pemandangan mangrove-nya saja yang patut diabadikan dalam jepretan foto. Beberapa spot foto yang instagenic disini pun mampu dicoba oleh wisatawan.
+
+                Wisatawan yang datang mampu berpose kece di depan spot foto yang telah di sediakan disini lantas mengabadikan moment tersebut dalam sebagian bidikan kamera. Wisatawan pun tidak ada salahnya untuk meng-upload foto tersebut di account Instagram.
+            </p>
+        </section>
+
+        <section id="budaya">
+            <h2>🤝 Masyarakat dan Budaya</h2>
+            <p>Budaya di Kota Bontang sangat kental dengan akulturasi dan keberagaman karena statusnya sebagai kota industri yang menarik banyak pendatang dari berbagai wilayah di Indonesia. Penduduk asli terdiri dari Suku Kutai Guntung dan Suku Bajau, hidup berdampingan dengan suku-suku pendatang dari berbagai daerah.</p>
+                <ul style="list-style-type: disc; margin-left: 20px;">
+                    <li> 
+                        <strong> Suku Asli: </strong> Penduduk asli utama di sekitar Bontang adalah Suku Kutai Guntung (sub-suku dari Kutai) yang mendiami wilayah pedalaman dan pesisir, serta Suku Bajau (atau Suku Laut) yang mendiami kawasan pesisir dan perkampungan di atas air seperti Bontang Kuala.
+                    </li>
+                    <li> 
+                        <strong> Suku Pendatang:</strong> Seiring berkembangnya industri besar (LNG dan pupuk), Bontang menjadi magnet bagi tenaga kerja dari seluruh nusantara. Kelompok pendatang terbesar biasanya berasal dari Bugis/Makassar, Jawa, Banjar dan Batak.
+                    </li>
+                </ul>
+        </section>
+        
+            <section id="Jangan Hanya Mendengar, Rasakan Sendiri Pesona Bontang!" style="padding: 20px; background-color: #f1f1f4; border-radius: 10px; margin-top: 20px;">
+                <h2>Mengapa Kunjungan ke Bontang Harus Ada di Wishlist Anda?</h2>
+                <p style="font-size: 1.1em; color: #333;">
+                    Lupakan sejenak kota-kota yang itu-itu saja. Bontang menawarkan perpaduan pengalaman yang tak akan Anda temukan di tempat lain. Ini bukan hanya tentang industri; ini tentang petualangan, alam, dan energi!
+                </p>
+            
+                <ul style="list-style-type: disc; margin-left: 20px;">
+                    <li>
+                        <strong>Eksplorasi Bahari yang Menggoda:</strong> Siapkan kamera Anda untuk **Pulau Beras Basah**. Bersantai di pasir putih, menyelam di air jernih, dan nikmati pemandangan mercusuar yang ikonik. Tempat sempurna untuk melepaskan penat!
+                    </li>
+                    <li>
+                        <strong>Pintu Gerbang Alam Liar Kalimantan:</strong> Rasakan ketegangan menjelajahi sebagian **Taman Nasional Kutai (TNK)**. Jika beruntung, Anda bisa bertemu langsung dengan satwa liar endemik, termasuk Orangutan. Sebuah pengalaman yang mendidik dan mendebarkan.
+                    </li>
+                    <li>
+                        <strong>Menyaksikan Kekuatan Industri Raksasa:</strong> Kagumi kehebatan teknologi Indonesia. Lihatlah dari dekat bagaimana kota ini menjadi rumah bagi pengolahan gas alam cair (LNG) dan pupuk terbesar, bukti perpaduan harmonis antara alam dan kemajuan.
+                    </li>
+                    <li>
+                        <strong>Kota Taman yang Bersih:</strong> Nikmati suasana kota yang asri dan terawat dengan baik, sesuai dengan julukannya sebagai "Kota Taman". Udara segar dan ruang terbuka hijau menanti Anda.
+                    </li>
+                </ul>
+            
+                <blockquote style="margin: 15px 0; padding: 10px 15px; border-left: 5px solid #007bff; background-color: #d1d0d7;">
+                    <strong>Tunggu Apa Lagi?</strong> Bontang menunggu untuk diukir dalam memori perjalanan Anda. Segera jadwalkan petualangan unik ini dan saksikan sendiri keindahan "Jantung Industri" yang bersemi di pesisir Kalimantan Timur! 
+                    <p>
+                    <strong>Jangan Hanya Mendengar, Rasakan Sendiri Pesona Bontang!</strong>
+                    </p>
+                </blockquote>
+                
+                <a href="#booking-info" style="display: inline-block; padding: 10px 20px; background-color: #5131cf; color: white; text-decoration: none; border-radius: 5px; font-weight: bold;">
+                    Rencanakan Perjalanan Anda ke Kota Bontang Sekarang!
+                </a>
+            </section>
+         </section>
+    <footer>
+        <p style="text-align: center; padding: 10px; background-color: #333; color: white;">&copy; 2025 Pengenalan Kota Bontang</p>
+    </footer>
+
+</body>
+</html>
